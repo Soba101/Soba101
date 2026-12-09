@@ -1,5 +1,3 @@
-👋 Hi there! I'm Soba
-
 ## About Me
 
   I like using AI to solve real, everyday problems. I got into it out of curiosity, and I'm still curious.
